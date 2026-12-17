@@ -1,0 +1,29 @@
+# ==============================================================================
+# Reusable Gitleaks Configuration (.gitleaks.toml)
+# Extends the built-in gitleaks default ruleset with project-safe allowlists
+# for example/placeholder files and generated lockfiles.
+# ==============================================================================
+
+title = "Reusable Security Audit Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Global allowlist for non-secret template/lockfile/test-fixture paths"
+paths = [
+  '''^\.env\.example$''',
+  '''^\.env\.template$''',
+  '''^\.env\.sample$''',
+  '''(^|/)package-lock\.json$''',
+  '''(^|/)yarn\.lock$''',
+  '''(^|/)pnpm-lock\.yaml$''',
+  '''(^|/)poetry\.lock$''',
+  '''(^|/)composer\.lock$''',
+  '''(^|/)\.gitleaks\.toml$''',
+]
+
+regexes = [
+  '''(?i)(your[-_]?api[-_]?key|replace[-_]?me|placeholder|example[-_]?secret|changeme|dummy[-_]?token)''',
+  '''^postgres(ql)?://(user|postgres):(password|changeme)@(localhost|127\.0\.0\.1)''',
+]
