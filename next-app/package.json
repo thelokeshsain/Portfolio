@@ -15,7 +15,7 @@
     "groq-sdk": "^1.6.0",
     "jsonwebtoken": "^9.0.3",
     "lucide-react": "^1.21.0",
-    "mongoose": "^9.7.1",
+    "mongoose": "^9.12.2",
     "next": "16.2.9",
     "nodemailer": "^9.0.1",
     "otpauth": "^9.5.1",
