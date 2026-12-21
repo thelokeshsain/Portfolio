@@ -1,6 +1,6 @@
 # ==============================================================================
-# Reusable Dependabot Configuration (.github/dependabot.yml)
-# Remove or comment out ecosystems not present in the target repository.
+# Dependabot Configuration (.github/dependabot.yml)
+# Only includes ecosystems verified present in this repository.
 # ==============================================================================
 
 version: 2
@@ -15,13 +15,19 @@ updates:
           - "*"
 
   - package-ecosystem: "npm"
-    directory: "/"
+    directory: "/backend"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
 
-  - package-ecosystem: "pip"
-    directory: "/"
+  - package-ecosystem: "npm"
+    directory: "/frontend"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: "npm"
+    directory: "/next-app"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
