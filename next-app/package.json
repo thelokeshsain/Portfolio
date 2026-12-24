@@ -21,7 +21,7 @@
     "otpauth": "^9.5.1",
     "qrcode": "^1.5.4",
     "react": "19.2.4",
-    "react-dom": "19.2.4",
+    "react-dom": "19.3.1",
     "react-hot-toast": "^2.6.0"
   },
   "devDependencies": {
